@@ -1,1 +1,1 @@
-# openboardx-releases
+# openboardx-releases-public
